@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 065｜Two-Line Editorial Journal: redraws a few key objects and the main relationship of a photo as a minimal hand-drawn line drawing with a thin, slightly clumsy black pen skeleton plus two coloured lines picked from the photo (usually one warm and one cool, or one dark and one light) that run beside, overlap or slip off the black line like hand-pulled two-colour printing, with no large colour fills, a near-white paper ground with faint fibres, wide whitespace and small, narrow, slightly uneven letterpress-style text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-065 or asks for black-and-two-colour line drawing, off-register line art or letterpress-style editorial sketches from a photo.",
-  "short_description": "双线编辑志：黑色结构线加两种照片彩线，错位叠印出旧印刷般的手绘节奏",
+  "short_description": "斜排小铅字·手绘错位套色·书店荐书卡：黑色结构线加两种照片彩线，错位叠印出旧印刷般的手绘节奏",
   "zh-CN": {
-    "name": "双线编辑志",
+    "name": "斜排小铅字·手绘错位套色·书店荐书卡",
+    "old_name": "双线编辑志",
+    "open": "黑线刚勾完轮廓，彩线偏要错开再描一遍。画里不涂大色块，就靠发抖的线条和英文撑场。",
+    "points": [
+      {
+        "title": "小字跟图案唱反调",
+        "text": "画着雪花那张，原图是粉红方块里的「冬」字本。成品本子两边飘着雪花，左边小字却写「有些东西留给更暖的冬天」。一边下雪，一边说暖，冷天的本子就俏皮了起来。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "红弧线领着目光走",
+        "text": "蓝本红字那张，单画方本子容易死板。目光先撞上大红「冬」字，再顺红弧线绕向左下。视线滑进左下空白，方正的本子就带出转起来的动势。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "彩线和黑线故意错开一点，别描在同一道上。两条线挨着又对不齐，像老印刷机走了位，线条自己就有了晃动的劲儿。画自行车也行，彩线只跟着车轮描，轮子看着像在转。",
+    "trick_prompt": "近白纸纹底极简线稿，微抖细黑笔作骨架，允许越线断笔；提原图两色画错位线，不填大色块；留白配歪斜窄体小铅字。",
+    "when": "拍造型干脆、颜色鲜明的小物时用：透明文具盒、冰美式、亮色球鞋。",
     "tagline": "用一根黑线搭骨架，再用照片里的两种颜色画出错位套色的手绘线稿。",
     "look": "照片只留下几个关键对象和最重要的关系，用纤细、略笨拙的黑色钢笔线画出准确的姿态和结构，线条会抖、会断、会越线。再从照片里挑两种有张力的颜色，通常一冷一暖，画成彩线贴着黑线并行、叠压或轻微错开，像手工套色印刷，不做大面积填色。底色是接近白色的纸面，留白很多。文字是小号、细窄、排得略有歪斜的铅字感字体，可能竖排或贴着线条走。",
     "traits": ["黑色骨架", "两种源图彩线", "错位叠压", "旧印刷节奏", "微型排版"],
