@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-065"
   short_description: "斜排小铅字·手绘错位套色·书店荐书卡：黑色结构线加两种照片彩线，错位叠印出旧印刷般的手绘节奏"
-  default_prompt: "Use $xxd-panel-065 to turn my photo into Two-Line Editorial Journal artwork."
+  default_prompt: "Use $xxd-panel-065 to turn my photo into Tilted Small Type artwork."
 
 policy:
   allow_implicit_invocation: true

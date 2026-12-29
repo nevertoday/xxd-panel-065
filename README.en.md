@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 065｜Two-Line Editorial Journal
+# XXD Panel 065｜Tilted Small Type · Off-Register Lines · Bookshop Staff Pick
 
 **Draws your photo with a black line skeleton and two photo colours that slip off-register like old two-colour printing.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Once the black pen finishes the outline, the coloured ink goes over it again just slightly offset, creating off-register lines. No big flat blocks of colour here, just wobbly lines and small English type holding the whole page together.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Small type says the opposite"><br><strong>Small type says the opposite</strong><br>In the snowflake picture, the original image shows a notebook marked “冬” (winter) inside a pink square. In the finished drawing, snowflakes float on both sides of the notebook, yet the small type on the left reads “Some things are kept for a warmer winter.” Put snow next to talk of warmth, and a wintry notebook suddenly feels playful.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A red arc leads the eye"><br><strong>A red arc leads the eye</strong><br>In the one with the blue notebook and red character, drawing a square notebook on its own can feel stiff. Your eye hits the big red “冬” (winter) first, then follows the red arc as it loops towards the bottom left. As your gaze glides into that empty space, the boxy notebook starts to feel like it is turning.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Draw off-register lines in colour, shifted slightly from the black ones instead of tracing right on top. When two lines sit side by side without quite lining up, as if an old printing press had slipped, the outlines pick up a lively wobble on their own. You can try it on a bicycle too: run the coloured line just around the wheels, and they look like they are spinning.
+
+Copy this line:
+
+> Minimalist hand-drawn line drawing on a near-white textured paper background, slender slightly wobbly black pen lines forming the base structure with overshoots and broken strokes allowed, two colours extracted from the original image used for off-register lines, no large flat colour fills, generous whitespace paired with tilted small narrow letterpress type.
+
+**When to use it:** Best for small objects with crisp shapes and bold colours: a clear pencil case, an iced Americano, or bright trainers.
+
+**Formerly:** Two-Line Editorial Journal<br>**Keywords:** Black skeleton · Two photo colours · Off-register overlap · Old print rhythm · Micro typography
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 065 prompt.
 
-- **What it looks like:** Only a few key objects and the main relationship are kept, drawn with thin, slightly clumsy black pen lines that get the pose and structure right while wobbling, breaking and overshooting. Two colours from the photo with some tension between them, usually one warm and one cool, are added as lines that run beside, overlap or slip off the black line like hand-pulled two-colour printing, with no large fills. The ground is near-white paper with plenty of empty space. Text is small, narrow letterpress-style type, slightly uneven, sometimes vertical or following a line.
-- **Keywords:** Black skeleton · Two photo colours · Off-register overlap · Old print rhythm · Micro typography
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
